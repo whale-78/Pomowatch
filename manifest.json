@@ -1,0 +1,24 @@
+{
+  "name": "学習管理ポモドーロ",
+  "short_name": "ポモドーロ",
+  "description": "学習時間と集中度を記録・可視化するポモドーロタイマー",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "productivity",
+    "education"
+  ],
+  "lang": "ja",
+  "dir": "ltr"
+}
